@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="336" viewBox="0 0 1080 336">
+<title>Hamid Abdullah | Full-stack JavaScript developer</title>
+<defs>
+<radialGradient id="bg" cx="84%" cy="42%" r="73%"><stop stop-color="#153b50"/><stop offset="1" stop-color="#07131f"/></radialGradient>
+<linearGradient id="ink" x2="1" y2="1"><stop stop-color="#95ffca"/><stop offset=".48" stop-color="#47dbeb"/><stop offset="1" stop-color="#737aff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#95ffdc" opacity=".18"/></pattern>
+</defs>
+<rect width="1080" height="336" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M650 0H1080V336H650Z"/>
+<g transform="translate(883 168) rotate(-32)" fill="none" stroke="url(#ink)" stroke-width="1.6">
+<ellipse cx="-57" rx="122" ry="67" transform="rotate(-70 -57 0)"/>
+<ellipse cx="-55" rx="122" ry="67" transform="rotate(-67.4 -55 0)"/>
+<ellipse cx="-53" rx="122" ry="67" transform="rotate(-64.8 -53 0)"/>
+<ellipse cx="-51" rx="122" ry="67" transform="rotate(-62.2 -51 0)"/>
+<ellipse cx="-49" rx="122" ry="67" transform="rotate(-59.6 -49 0)"/>
+<ellipse cx="-47" rx="122" ry="67" transform="rotate(-57 -47 0)"/>
+<ellipse cx="-45" rx="122" ry="67" transform="rotate(-54.4 -45 0)"/>
+<ellipse cx="-43" rx="122" ry="67" transform="rotate(-51.8 -43 0)"/>
+<ellipse cx="-41" rx="122" ry="67" transform="rotate(-49.2 -41 0)"/>
+<ellipse cx="-39" rx="122" ry="67" transform="rotate(-46.599999999999994 -39 0)"/>
+<ellipse cx="-37" rx="122" ry="67" transform="rotate(-44 -37 0)"/>
+<ellipse cx="-35" rx="122" ry="67" transform="rotate(-41.4 -35 0)"/>
+<ellipse cx="-33" rx="122" ry="67" transform="rotate(-38.8 -33 0)"/>
+<ellipse cx="-31" rx="122" ry="67" transform="rotate(-36.199999999999996 -31 0)"/>
+<ellipse cx="-29" rx="122" ry="67" transform="rotate(-33.6 -29 0)"/>
+<ellipse cx="-27" rx="122" ry="67" transform="rotate(-31 -27 0)"/>
+<ellipse cx="-25" rx="122" ry="67" transform="rotate(-28.4 -25 0)"/>
+<ellipse cx="-23" rx="122" ry="67" transform="rotate(-25.799999999999997 -23 0)"/>
+<ellipse cx="-21" rx="122" ry="67" transform="rotate(-23.199999999999996 -21 0)"/>
+<ellipse cx="-19" rx="122" ry="67" transform="rotate(-20.6 -19 0)"/>
+<ellipse cx="-17" rx="122" ry="67" transform="rotate(-18 -17 0)"/>
+<ellipse cx="-15" rx="122" ry="67" transform="rotate(-15.399999999999999 -15 0)"/>
+<ellipse cx="-13" rx="122" ry="67" transform="rotate(-12.799999999999997 -13 0)"/>
+<ellipse cx="-11" rx="122" ry="67" transform="rotate(-10.199999999999996 -11 0)"/>
+<ellipse cx="-9" rx="122" ry="67" transform="rotate(-7.599999999999994 -9 0)"/>
+<ellipse cx="-7" rx="122" ry="67" transform="rotate(-5 -7 0)"/>
+<ellipse cx="-5" rx="122" ry="67" transform="rotate(-2.3999999999999915 -5 0)"/>
+<ellipse cx="-3" rx="122" ry="67" transform="rotate(0.20000000000000284 -3 0)"/>
+<ellipse cx="-1" rx="122" ry="67" transform="rotate(2.799999999999997 -1 0)"/>
+<ellipse cx="1" rx="122" ry="67" transform="rotate(5.400000000000006 1 0)"/>
+<ellipse cx="3" rx="122" ry="67" transform="rotate(8 3 0)"/>
+<ellipse cx="5" rx="122" ry="67" transform="rotate(10.600000000000009 5 0)"/>
+<ellipse cx="7" rx="122" ry="67" transform="rotate(13.200000000000003 7 0)"/>
+<ellipse cx="9" rx="122" ry="67" transform="rotate(15.799999999999997 9 0)"/>
+<ellipse cx="11" rx="122" ry="67" transform="rotate(18.400000000000006 11 0)"/>
+<ellipse cx="13" rx="122" ry="67" transform="rotate(21 13 0)"/>
+<ellipse cx="15" rx="122" ry="67" transform="rotate(23.60000000000001 15 0)"/>
+<ellipse cx="17" rx="122" ry="67" transform="rotate(26.200000000000003 17 0)"/>
+<ellipse cx="19" rx="122" ry="67" transform="rotate(28.799999999999997 19 0)"/>
+<ellipse cx="21" rx="122" ry="67" transform="rotate(31.400000000000006 21 0)"/>
+<ellipse cx="23" rx="122" ry="67" transform="rotate(34 23 0)"/>
+<ellipse cx="25" rx="122" ry="67" transform="rotate(36.60000000000001 25 0)"/>
+<ellipse cx="27" rx="122" ry="67" transform="rotate(39.2 27 0)"/>
+<ellipse cx="29" rx="122" ry="67" transform="rotate(41.8 29 0)"/>
+<ellipse cx="31" rx="122" ry="67" transform="rotate(44.400000000000006 31 0)"/>
+<ellipse cx="33" rx="122" ry="67" transform="rotate(47 33 0)"/>
+<ellipse cx="35" rx="122" ry="67" transform="rotate(49.60000000000001 35 0)"/>
+<ellipse cx="37" rx="122" ry="67" transform="rotate(52.2 37 0)"/>
+<ellipse cx="39" rx="122" ry="67" transform="rotate(54.80000000000001 39 0)"/>
+<ellipse cx="41" rx="122" ry="67" transform="rotate(57.400000000000006 41 0)"/>
+<ellipse cx="43" rx="122" ry="67" transform="rotate(60 43 0)"/>
+<ellipse cx="45" rx="122" ry="67" transform="rotate(62.599999999999994 45 0)"/>
+<ellipse cx="47" rx="122" ry="67" transform="rotate(65.20000000000002 47 0)"/>
+<ellipse cx="49" rx="122" ry="67" transform="rotate(67.80000000000001 49 0)"/>
+<ellipse cx="51" rx="122" ry="67" transform="rotate(70.4 51 0)"/>
+<ellipse cx="53" rx="122" ry="67" transform="rotate(73 53 0)"/>
+<ellipse cx="55" rx="122" ry="67" transform="rotate(75.6 55 0)"/>
+<ellipse cx="57" rx="122" ry="67" transform="rotate(78.20000000000002 57 0)"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#f5fbff">
+<text x="50" y="59" font-family="monospace" font-size="18" letter-spacing="3" fill="#79f7d2">MOBILE  /  WEB  /  APIs</text>
+<text x="46" y="139" font-size="76" font-weight="700" letter-spacing="-3">Hamid Abdullah<tspan fill="#79f7d2">.</tspan></text>
+<text x="50" y="182" font-size="29" fill="#c4d8e8">Full-stack JavaScript developer</text>
+<path d="M50 214H635" stroke="#345060"/>
+<g transform="translate(50 0)"><text y="266" font-size="36" font-weight="bold">100K+</text><text y="296" font-size="20" fill="#b4cbde">downloads</text></g><g transform="translate(255 0)"><text y="266" font-size="36" font-weight="bold">10+</text><text y="296" font-size="20" fill="#b4cbde">apps shipped</text></g><g transform="translate(460 0)"><text y="266" font-size="36" font-weight="bold">3+</text><text y="296" font-size="20" fill="#b4cbde">years building</text></g>
+</g></svg>
