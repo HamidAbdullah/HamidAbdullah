@@ -1,4 +1,4 @@
-<h1 align="center"><img src="./assets/hamid.svg" width="100%" alt="Hamid Abdullah — Full-stack JavaScript developer. 100K+ downloads, 10+ apps shipped, 3+ years of experience."></h1>
+<p align="center"><img src="./assets/hamid.svg" width="100%" alt="Hamid Abdullah — Full-stack JavaScript developer. 100K+ downloads, 10+ apps shipped, 3+ years of experience."></p>
 
 <p align="center">
   <a href="https://innspirovatetech.com/"><strong>Innspirovate Tech</strong></a> &nbsp; · &nbsp;
@@ -8,35 +8,29 @@
 
 I’m **Hamid**, co-founder of **Innspirovate Tech**, where I lead mobile and web development. I build React Native apps and the APIs behind them, from the first data model through the final app store release.
 
-## Selected releases
+## Apps I’ve shipped
 
-| Product | What I built | Downloads |
-| :--- | :--- | ---: |
-| **Islam Encyclo** | An Islamic reference app with a React Native interface and Firebase backend. | **50,000+** |
-| **Wimbo** | The mobile client in React Native and the server that powers it in Node.js. | **50,000+** |
+<p align="center">
+  <img width="49%" src="./assets/encyclo.svg" alt="Islam Encyclo · React Native and Firebase · 50K+ downloads">
+  <img width="49%" src="./assets/wimbo.svg" alt="Wimbo · React Native and Node.js · 50K+ downloads">
+</p>
 
-## Explore the code
+I built **Islam Encyclo**, an Islamic reference app backed by Firebase. For **Wimbo**, I developed both the React Native client and the Node.js API.
 
-### [Digital Tasbih Counter ↗](https://github.com/HamidAbdullah/Tasbhi_Counter_App)
+## Explore my code
 
-Each tap gives haptic feedback and advances a circular progress indicator. Users can set their own round length, track streaks, and review weekly and monthly progress.
+**[Digital Tasbih Counter](https://github.com/HamidAbdullah/Tasbhi_Counter_App)** &nbsp; `React Native`<br>
+Each tap gives haptic feedback and advances a progress ring. Set a goal for each round, track streaks, and review weekly or monthly progress.
 
-`React Native`  `Material 3`  `Haptics`
+**[Quran Data](https://github.com/HamidAbdullah/QuranData)** &nbsp; `JSON` &nbsp; `MP3`<br>
+Browse all 114 surahs and 30 juz, look up translations by language, and match individual verses to their audio files.
 
-### [Quran Data ↗](https://github.com/HamidAbdullah/QuranData)
+## My toolkit
 
-A collection of structured data covering all **114 surahs** and **30 juz**. Explore the JSON indexes, look up translations by language, or match individual verses to audio files.
-
-`JSON`  `Translations`  `MP3`
-
-## Development stack
-
-| Area | Tools |
-| :--- | :--- |
-| **Mobile & web** | TypeScript · JavaScript · React Native · React · Redux · Tailwind CSS |
-| **Backend & data** | Node.js · Express · REST APIs · Firebase · MongoDB |
-| **Version control & API testing** | Git · Postman |
+<p align="center">
+  <img width="88%" src="https://skillicons.dev/icons?i=ts,js,react,redux,tailwind,nodejs,express,firebase,mongodb,git,postman" alt="TypeScript, JavaScript, React, Redux, Tailwind CSS, Node.js, Express, Firebase, MongoDB, Git and Postman">
+</p>
 
 ---
 
-**Working on a mobile app?** [Tell me what you’re building →](mailto:hamidabdullahofficial@gmail.com)
+<p align="center"><strong>Building a mobile app?</strong> &nbsp; <a href="mailto:hamidabdullahofficial@gmail.com">Tell me about your project →</a></p>
